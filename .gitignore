@@ -1,0 +1,31 @@
+# Keystores & private keys
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.pk8
+
+# Compiled APKs & Android binaries
+*.apk
+*.apks
+*.xapk
+*.dex
+*.so
+
+# Large databases
+*.db
+*.sqlite
+
+# Archives & temporary extractions
+*.tar.gz
+*.zip
+*_tmp/
+waze_src/
+out/
+splits/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
